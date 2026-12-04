@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forest Heights D2 Corner — Floor Plans + 面积</title>
+<style>
+  :root{ --ink:#1c1c1c; --paper:#faf9f6; --line:#d8d3c8; --accent:#a4552c; }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);
+    font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;}
+  header{padding:18px 16px 12px;border-bottom:1px solid var(--line)}
+  h1{font-size:16px;margin:0 0 4px;letter-spacing:.02em}
+  .sub{font-size:12px;color:#6d6558;line-height:1.5}
+  .bar{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:8px;align-items:center;
+    padding:10px 16px;background:rgba(250,249,246,.96);backdrop-filter:blur(6px);
+    border-bottom:1px solid var(--line);font-size:13px;}
+  .bar button{font:inherit;font-size:13px;padding:7px 13px;border:1px solid #c9c2b4;background:#fff;
+    border-radius:8px;color:var(--ink);cursor:pointer;-webkit-tap-highlight-color:transparent;}
+  .bar button:active{background:#efece5}
+  .bar button.on{background:#1c1c1c;color:#fff;border-color:#1c1c1c}
+  .bar .gap{width:10px}
+  .stage{overflow:auto;-webkit-overflow-scrolling:touch;padding:10px 0 4px;background:#fff}
+  .stage svg{display:block;height:auto}
+  .stage svg.hide{display:none}
+  section{padding:16px;border-top:1px solid var(--line)}
+  h2{font-size:13px;margin:0 0 10px;letter-spacing:.06em;text-transform:uppercase;color:#6d6558}
+  ul{margin:0;padding-left:18px;font-size:13px;line-height:1.75}
+  li{margin-bottom:4px}
+  .warn{color:var(--accent)}
+  table{border-collapse:collapse;width:100%;font-size:12.5px}
+  th{font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:#8a8171;text-align:right;padding:4px 6px;font-weight:500}
+  th:first-child{text-align:left}
+  td{padding:7px 6px;border-bottom:1px solid #eceadf;vertical-align:top;text-align:right;font-variant-numeric:tabular-nums}
+  td:first-child{text-align:left;color:#3a3a3a;font-variant-numeric:normal}
+  tr.sum td{font-weight:700;background:#f4f1ea;border-bottom:1px solid #ddd8cc}
+  tr.tot td{font-weight:700;color:#a4552c;background:#f8efe8;border-bottom:2px solid #a4552c}
+  tr.dim td{color:#9a9183}
+  .big{font-size:15px;line-height:1.6;margin:0 0 12px}
+  .big b{font-size:19px;color:var(--accent)}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>FOREST HEIGHTS – CP FASA 2 · 2 STOREY TERRACE · TYPE D2 · CORNER UNIT (LEFT)</h1>
+  <div class="sub">GROUND + FIRST FLOOR PLAN — 含侧边扩建（最终方案）<br>尺寸单位 mm · 官方尺寸 + 手写扩建尺寸</div>
+</header>
+
+<div class="bar">
+  <button id="bGF" class="on">地面层</button>
+  <button id="b1F">二楼</button>
+  <span class="gap"></span>
+  <button id="zin">+</button>
+  <button id="zout">−</button>
+  <button id="zfit">适应</button>
+</div>
+
+<div class="stage" id="stage">
+
+<!-- ============================================================ GROUND FLOOR -->
+<svg id="svgGF" class="pl" viewBox="-2600 -3200 17000 24900" xmlns="http://www.w3.org/2000/svg"
+     font-family="'Noto Sans SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">
+<defs>
+  <pattern id="roofA" width="520" height="520" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="520" stroke="#c9a338" stroke-width="80" opacity="0.42"/>
+  </pattern>
+  <pattern id="roofB" width="520" height="520" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+    <line x1="0" y1="0" x2="0" y2="520" stroke="#2f8f8f" stroke-width="70" opacity="0.40" stroke-dasharray="170 120"/>
+  </pattern>
+  <marker id="ar" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="strokeWidth">
+    <path d="M0,0 L9,4.5 L0,9 Z" fill="#3a3a3a"/>
+  </marker>
+  <marker id="arR" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="strokeWidth">
+    <path d="M0,0 L9,4.5 L0,9 Z" fill="#a4552c"/>
+  </marker>
+</defs>
+
+<text x="0" y="-2620" font-size="330" font-weight="600" letter-spacing="30">GROUND FLOOR PLAN — 地面层平面图（扩建后）</text>
+
+<polygon points="0,0 13196,0 13196,15800 8700,19812 0,19812" fill="#cfdfc4"/>
+<polygon points="0,0 6171,0 6171,3450 4900,3450 4900,2275 1150,2275 1150,3450 0,3450" fill="#e6e2d8"/>
+<polygon points="6171,0 9550,0 11500,2560 11500,12192 6171,12192" fill="#ece7dd"/>
+<rect x="0" y="13625" width="6171" height="6187" fill="#dcdcdc"/>
+<line x1="0" y1="18100" x2="6171" y2="18100" stroke="#c4c4c4" stroke-width="30"/>
+
+<polygon points="0,0 6171,0 6171,3450 4900,3450 4900,2275 1150,2275 1150,3450 0,3450" fill="url(#roofA)"/>
+<polygon points="6171,150 9476,150 11350,2610 11350,3700 6171,3700" fill="url(#roofA)"/>
+<polygon points="6171,9100 11350,9100 11350,12042 6171,12042" fill="url(#roofB)"/>
+<polygon points="6171,9100 11350,9100 11350,12042 6171,12042" fill="none" stroke="#2f8f8f" stroke-width="35" stroke-dasharray="260 180"/>
+
+<polygon points="0,0 13196,0 13196,15800 8700,19812 0,19812" fill="none"
+         stroke="#4a4a4a" stroke-width="45" stroke-dasharray="520 240 90 240"/>
+
+<polygon points="0,3450 1150,3450 1150,2275 4900,2275 4900,3450 6171,3450 6171,13625 0,13625" fill="#1c1c1c"/>
+<rect x="150" y="3600" width="5871" height="9875" fill="#ffffff"/>
+<rect x="1300" y="2425" width="3450" height="1025" fill="#ffffff"/>
+<rect x="3000" y="3600" width="110" height="3900" fill="#1c1c1c"/>
+<rect x="150"  y="7500" width="2960" height="110" fill="#1c1c1c"/>
+<rect x="1450" y="7610" width="110"  height="1040" fill="#1c1c1c"/>
+<rect x="150"  y="8650" width="1410" height="110" fill="#1c1c1c"/>
+<rect x="2250" y="2425" width="110"  height="1025" fill="#1c1c1c"/>
+
+<polygon points="6171,6600 7100,6600 7100,9500 6171,9500" fill="#1c1c1c"/>
+<rect x="6171" y="6750" width="779" height="2600" fill="#d9d4c9"/>
+
+<g stroke="#1c1c1c" stroke-width="32" fill="none">
+  <rect x="1750" y="13475" width="900" height="150" fill="#ffffff" stroke="none"/>
+  <path d="M1750,13475 L1750,12575"/><path d="M2650,13475 A900,900 0 0,0 1750,12575"/>
+  <rect x="3300" y="13475" width="2300" height="150" fill="#ffffff" stroke="none"/>
+  <line x1="3300" y1="13520" x2="5600" y2="13520"/><line x1="3300" y1="13580" x2="5600" y2="13580"/>
+  <rect x="1900" y="7500" width="900" height="110" fill="#ffffff" stroke="none"/>
+  <path d="M1900,7500 L1900,6600"/><path d="M2800,7500 A900,900 0 0,0 1900,6600"/>
+  <rect x="300" y="3450" width="750" height="150" fill="#ffffff" stroke="none"/>
+  <line x1="300" y1="3495" x2="1050" y2="3495"/><line x1="300" y1="3555" x2="1050" y2="3555"/>
+  <rect x="3300" y="3450" width="800" height="150" fill="#ffffff" stroke="none"/>
+  <path d="M4100,3600 L4100,4400"/><path d="M3300,3600 A800,800 0 0,0 4100,4400"/>
+  <rect x="2250" y="2650" width="110" height="700" fill="#ffffff" stroke="none"/>
+  <line x1="2305" y1="2650" x2="2305" y2="3350" stroke-dasharray="130 110"/>
+  <rect x="5150" y="3450" width="800" height="150" fill="#ffffff" stroke="none"/>
+  <path d="M5150,3600 L5150,4400"/><path d="M5950,3600 A800,800 0 0,1 5150,4400"/>
+  <rect x="1450" y="7750" width="110" height="800" fill="#ffffff" stroke="none"/>
+  <path d="M1560,7750 L2360,7750"/><path d="M1560,8550 A800,800 0 0,0 2360,7750"/>
+  <rect x="6021" y="3900" width="150" height="1700" fill="#ffffff" stroke="none"/>
+  <line x1="6066" y1="3900" x2="6066" y2="5600"/><line x1="6126" y1="3900" x2="6126" y2="5600"/>
+  <rect x="6021" y="7200" width="150" height="1700" fill="#ffffff" stroke="none"/>
+  <line x1="6066" y1="7200" x2="6066" y2="8100"/><line x1="6126" y1="8000" x2="6126" y2="8900"/>
+</g>
+
+<g stroke="#1c1c1c" stroke-width="30" fill="none">
+  <rect x="150" y="8760" width="1550" height="3540"/>
+  <line x1="150" y1="9055" x2="1700" y2="9055"/><line x1="150" y1="9350" x2="1700" y2="9350"/>
+  <line x1="150" y1="9645" x2="1700" y2="9645"/><line x1="150" y1="9940" x2="1700" y2="9940"/>
+  <line x1="150" y1="10235" x2="1700" y2="10235"/><line x1="150" y1="10530" x2="1700" y2="10530"/>
+  <line x1="150" y1="10825" x2="1700" y2="10825"/><line x1="150" y1="11120" x2="1700" y2="11120"/>
+  <line x1="150" y1="11415" x2="1700" y2="11415"/><line x1="150" y1="11710" x2="1700" y2="11710"/>
+  <line x1="150" y1="12005" x2="1700" y2="12005"/>
+  <line x1="925" y1="12180" x2="925" y2="8950" stroke-width="40" marker-end="url(#ar)"/>
+</g>
+<text x="1160" y="12430" font-size="200" fill="#1c1c1c">UP</text>
+
+<g stroke="#1c1c1c" stroke-width="28" fill="none">
+  <rect x="3900" y="2550" width="420" height="620" rx="140"/>
+  <circle cx="2800" cy="2800" r="150"/>
+</g>
+
+<path fill="#1c1c1c" fill-rule="evenodd"
+      d="M6171,0 L9550,0 L11500,2560 L11500,12192 L6171,12192 Z
+         M6171,150 L9476,150 L11350,2610 L11350,12042 L6171,12042 Z"/>
+<rect x="0" y="0" width="6171" height="150" fill="#6f6a60"/>
+<line x1="0" y1="75" x2="6171" y2="75" stroke="#ffffff" stroke-width="40" stroke-dasharray="300 240"/>
+<rect x="0" y="0" width="150" height="3450" fill="#1c1c1c"/>
+
+<g stroke="#1c1c1c" stroke-width="32" fill="none">
+  <rect x="11350" y="4600" width="150" height="3900" fill="#ece7dd" stroke="none"/>
+  <line x1="11395" y1="4600" x2="11395" y2="8500"/><line x1="11455" y1="4600" x2="11455" y2="8500"/>
+  <rect x="7100" y="12042" width="1500" height="150" fill="#ece7dd" stroke="none"/>
+  <line x1="7100" y1="12087" x2="7900" y2="12087"/><line x1="7800" y1="12147" x2="8600" y2="12147"/>
+  <rect x="9300" y="12042" width="1900" height="150" fill="#ece7dd" stroke="none"/>
+  <line x1="9300" y1="12087" x2="11200" y2="12087"/><line x1="9300" y1="12147" x2="11200" y2="12147"/>
+  <polygon points="10222,882 10828,1677 10709,1768 10103,973" fill="#ece7dd" stroke="none"/>
+  <path d="M10103,973 L9308,1579"/><path d="M10709,1768 A1000,1000 0 0,1 9308,1579"/>
+</g>
+
+<g fill="#1c1c1c">
+  <rect x="0" y="13625" width="260" height="260"/><rect x="5911" y="13625" width="260" height="260"/>
+  <rect x="0" y="19552" width="620" height="260"/><rect x="5551" y="19552" width="620" height="260"/>
+  <rect x="2900" y="19552" width="300" height="260"/>
+</g>
+
+<g fill="#1c1c1c" text-anchor="middle" font-size="270" letter-spacing="26">
+  <text x="1580" y="5550">BEDROOM 3</text><text x="3620" y="2980">BATH 3</text>
+  <text x="4570" y="4950">KITCHEN</text><text x="4570" y="8050">DINING</text>
+  <text x="3900" y="11200">LIVING</text><text x="3085" y="16600">CAR PORCH</text>
+</g>
+<g fill="#3a3a3a" text-anchor="middle" font-size="200" letter-spacing="18">
+  <text x="855" y="8230">STORE</text><text x="3085" y="18900">DRIVEWAY</text>
+  <text x="10000" y="17300">TURFING 草地</text>
+</g>
+<text x="6640" y="8120" font-size="200" letter-spacing="18" fill="#3a3a3a"
+      text-anchor="middle" transform="rotate(-90 6640 8120)">TERRACE</text>
+<text x="3085" y="1180" text-anchor="middle" font-size="250" letter-spacing="20" fill="#7a6318">后院 REAR YARD</text>
+<text x="3085" y="1540" text-anchor="middle" font-size="215" fill="#7a6318">透明屋顶 TRANSPARENT ROOF</text>
+<text x="8700" y="6050" text-anchor="middle" font-size="340" font-weight="600" letter-spacing="28" fill="#a4552c">新建扩建区</text>
+<text x="8700" y="6430" text-anchor="middle" font-size="235" letter-spacing="22" fill="#a4552c">NEW EXTENSION  17'-0" × 40'-0"</text>
+<text x="9900" y="2050" text-anchor="middle" font-size="205" fill="#7a6318">透明屋顶</text>
+<text x="7900" y="10400" text-anchor="middle" font-size="205" fill="#246f6f">透明屋顶（选择性）OPTIONAL</text>
+
+<text x="3085" y="-330" text-anchor="middle" font-size="215" letter-spacing="14" fill="#3a3a3a">HALF WALL 半墙</text>
+<text x="8850" y="-330" text-anchor="middle" font-size="215" letter-spacing="14" fill="#3a3a3a">FULL WALL 全墙</text>
+<text x="-330" y="1750" text-anchor="middle" font-size="215" letter-spacing="14" fill="#3a3a3a"
+      transform="rotate(-90 -330 1750)">FULL WALL 全墙</text>
+<text x="10470" y="640" font-size="190" fill="#a4552c" transform="rotate(52.7 10470 640)">DOOR 门</text>
+<text x="11180" y="6550" font-size="190" fill="#a4552c" transform="rotate(-90 11180 6550)">WINDOW 窗</text>
+<text x="7850" y="12560" font-size="190" fill="#a4552c" text-anchor="middle">DOOR 门</text>
+<text x="10250" y="12560" font-size="190" fill="#a4552c" text-anchor="middle">WINDOW 窗</text>
+
+<g stroke="#3a3a3a" stroke-width="25" fill="none">
+  <line x1="0" y1="-120" x2="0" y2="-2160"/><line x1="6171" y1="-120" x2="6171" y2="-1260"/>
+  <line x1="11500" y1="-120" x2="11500" y2="-1260"/><line x1="13196" y1="-120" x2="13196" y2="-2160"/>
+  <line x1="0" y1="-2000" x2="13196" y2="-2000" marker-start="url(#ar)" marker-end="url(#ar)"/>
+  <line x1="0" y1="-1100" x2="6171" y2="-1100" marker-start="url(#ar)" marker-end="url(#ar)"/>
+  <line x1="6171" y1="-1100" x2="11500" y2="-1100" marker-start="url(#ar)" marker-end="url(#ar)"/>
+  <line x1="11500" y1="-1100" x2="13196" y2="-1100" marker-start="url(#ar)" marker-end="url(#ar)"/>
+  <line x1="-120" y1="0" x2="-2260" y2="0"/><line x1="-120" y1="2275" x2="-1360" y2="2275"/>
+  <line x1="-120" y1="13625" x2="-1360" y2="13625"/><line x1="-120" y1="19812" x2="-2260" y2="19812"/>
+  <line x1="-2100" y1="0" x2="-2100" y2="19812" marker-start="url(#ar)" marker-end="url(#ar)"/>
+  <line x1="-1200" y1="0" x2="-1200" y2="2275" marker-start="url(#ar)" marker-end="url(#ar)"/>
+  <line x1="-1200" y1="2275" x2="-1200" y2="13625" marker-start="url(#ar)" marker-end="url(#ar)"/>
+  <line x1="-1200" y1="13625" x2="-1200" y2="19812" marker-start="url(#ar)" marker-end="url(#ar)"/>
+</g>
+<g fill="#3a3a3a" font-size="245" text-anchor="middle">
+  <text x="6598" y="-2110">13196</text><text x="3085" y="-1210">6171</text>
+  <text x="8835" y="-1210">5329</text><text x="12348" y="-1210">1696</text>
+  <text x="-2210" y="9906" transform="rotate(-90 -2210 9906)">19812</text>
+  <text x="-1310" y="1137" transform="rotate(-90 -1310 1137)">2275</text>
+  <text x="-1310" y="7950" transform="rotate(-90 -1310 7950)">11350</text>
+  <text x="-1310" y="16718" transform="rotate(-90 -1310 16718)">6187</text>
+</g>
+
+<g stroke="#a4552c" stroke-width="28" fill="none">
+  <line x1="10850" y1="0" x2="10850" y2="12192" marker-start="url(#arR)" marker-end="url(#arR)"/>
+  <line x1="6171" y1="11450" x2="11350" y2="11450" marker-start="url(#arR)" marker-end="url(#arR)"/>
+  <line x1="12100" y1="12192" x2="12100" y2="13625" marker-start="url(#arR)" marker-end="url(#arR)"/>
+  <line x1="11520" y1="12192" x2="12300" y2="12192" stroke-width="22"/>
+  <line x1="6171" y1="13625" x2="12300" y2="13625" stroke-width="22" stroke-dasharray="180 140"/>
+</g>
+<g fill="#a4552c" font-size="250" text-anchor="middle">
+  <text x="10620" y="6096" transform="rotate(-90 10620 6096)">40'-0" (12192)</text>
+  <text x="8760" y="11290">17'-0" (5179)</text>
+  <text x="12620" y="13010" font-size="205" transform="rotate(-90 12620 13010)">1433</text>
+</g>
+
+<g transform="translate(8450,17700)">
+  <rect x="0" y="0" width="4700" height="2500" fill="#ffffff" fill-opacity="0.93" stroke="#8d8676" stroke-width="35"/>
+  <text x="200" y="420" font-size="215" letter-spacing="18" fill="#6d6558">LEGEND 图例</text>
+  <g font-size="205" fill="#1c1c1c">
+    <rect x="200" y="620" width="300" height="220" fill="#ffffff" stroke="#1c1c1c" stroke-width="35"/>
+    <text x="600" y="800">现有建筑 EXISTING</text>
+    <rect x="200" y="960" width="300" height="220" fill="#ece7dd" stroke="#a4552c" stroke-width="35"/>
+    <text x="600" y="1140">新建扩建 NEW EXTENSION</text>
+    <rect x="200" y="1300" width="300" height="220" fill="url(#roofA)" stroke="#8d8676" stroke-width="30"/>
+    <text x="600" y="1480">透明屋顶 TRANSP. ROOF</text>
+    <rect x="200" y="1640" width="300" height="220" fill="url(#roofB)" stroke="#2f8f8f" stroke-width="30"/>
+    <text x="600" y="1820">透明屋顶（选择性）</text>
+    <rect x="200" y="1980" width="300" height="220" fill="#cfdfc4" stroke="#8d8676" stroke-width="30"/>
+    <text x="600" y="2160">草地 TURFING</text>
+  </g>
+</g>
+
+<g transform="translate(0,20700)">
+  <g stroke="#3a3a3a" stroke-width="30">
+    <rect x="0" y="0" width="1000" height="150" fill="#1c1c1c"/><rect x="1000" y="0" width="1000" height="150" fill="#ffffff"/>
+    <rect x="2000" y="0" width="1000" height="150" fill="#1c1c1c"/><rect x="3000" y="0" width="1000" height="150" fill="#ffffff"/>
+    <rect x="4000" y="0" width="1000" height="150" fill="#1c1c1c"/>
+  </g>
+  <g font-size="200" fill="#3a3a3a" text-anchor="middle">
+    <text x="0" y="470">0</text><text x="2000" y="470">2</text><text x="4000" y="470">4</text><text x="5320" y="470">m</text>
+  </g>
+  <text x="6400" y="430" font-size="215" fill="#6d6558">单位 mm · 1 ft = 304.8 mm</text>
+</g>
+</svg>
+
+<!-- ============================================================ FIRST FLOOR -->
+<svg id="svg1F" class="pl hide" viewBox="-2600 -3200 17000 24900" xmlns="http://www.w3.org/2000/svg"
+     font-family="'Noto Sans SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">
+<defs>
+  <pattern id="rcroof" width="620" height="620" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="620" stroke="#9d9484" stroke-width="55" opacity="0.45"/>
+  </pattern>
+</defs>
+
+<text x="0" y="-2620" font-size="330" font-weight="600" letter-spacing="30">FIRST FLOOR PLAN — 二楼平面图</text>
+
+<!-- context below -->
+<polygon points="0,0 13196,0 13196,15800 8700,19812 0,19812" fill="#f2f1ec"/>
+<polygon points="6171,0 9550,0 11500,2560 11500,12192 6171,12192" fill="#e8e4da"/>
+<text x="8800" y="7400" text-anchor="middle" font-size="250" letter-spacing="20" fill="#9b8f7a">下方：扩建屋顶</text>
+<text x="8800" y="7760" text-anchor="middle" font-size="215" letter-spacing="16" fill="#9b8f7a">EXTENSION ROOF BELOW</text>
+<polygon points="6171,0 9550,0 11500,2560 11500,12192 6171,12192" fill="none" stroke="#b5aa94" stroke-width="40" stroke-dasharray="300 200"/>
+<rect x="0" y="13625" width="6171" height="6187" fill="none" stroke="#c3bbaa" stroke-width="40" stroke-dasharray="300 200"/>
+<text x="3085" y="18500" text-anchor="middle" font-size="215" letter-spacing="16" fill="#a99e8a">下方：车棚 CAR PORCH BELOW</text>
+<polygon points="0,0 13196,0 13196,15800 8700,19812 0,19812" fill="none"
+         stroke="#4a4a4a" stroke-width="45" stroke-dasharray="520 240 90 240"/>
+
+<!-- R.C. roof over porch -->
+<rect x="0" y="14600" width="6171" height="1900" fill="#e3e0d8"/>
+<rect x="0" y="14600" width="6171" height="1900" fill="url(#rcroof)"/>
+<rect x="0" y="14600" width="6171" height="1900" fill="none" stroke="#6d6558" stroke-width="45"/>
+
+<!-- balcony / ac slab -->
+<polygon points="300,13625 6171,13625 6171,14600 300,14600" fill="#1c1c1c"/>
+<rect x="300" y="13625" width="1710" height="825" fill="#dedad0"/>
+<rect x="2160" y="13625" width="4011" height="825" fill="#dedad0"/>
+
+<!-- first floor footprint -->
+<polygon points="0,3550 1900,3550 1900,2275 4250,2275 4250,3550 6171,3550 6171,13625 0,13625" fill="#1c1c1c"/>
+<rect x="150" y="3700" width="5871" height="9775" fill="#ffffff"/>
+<rect x="2050" y="2425" width="2050" height="1125" fill="#ffffff"/>
+
+<!-- partitions -->
+<rect x="3000" y="3700"  width="110"  height="4900" fill="#1c1c1c"/>
+<rect x="150"  y="6800"  width="2960" height="110"  fill="#1c1c1c"/>
+<rect x="1700" y="8600"  width="4321" height="110"  fill="#1c1c1c"/>
+<rect x="1700" y="8710"  width="110"  height="3380" fill="#1c1c1c"/>
+<rect x="150"  y="12090" width="2160" height="110"  fill="#1c1c1c"/>
+<rect x="2200" y="12200" width="110"  height="1275" fill="#1c1c1c"/>
+
+<!-- openings -->
+<g stroke="#1c1c1c" stroke-width="32" fill="none">
+  <!-- bath 2 door -> bedroom 2 -->
+  <rect x="2300" y="3550" width="800" height="150" fill="#ffffff" stroke="none"/>
+  <path d="M2300,3700 L2300,4500"/><path d="M3100,3700 A800,800 0 0,0 2300,4500"/>
+  <!-- bath 2 rear window -->
+  <rect x="2700" y="2275" width="800" height="150" fill="#ffffff" stroke="none"/>
+  <line x1="2700" y1="2320" x2="3500" y2="2320"/><line x1="2700" y1="2380" x2="3500" y2="2380"/>
+  <!-- bedroom 2 rear window -->
+  <rect x="400" y="3550" width="1300" height="150" fill="#ffffff" stroke="none"/>
+  <line x1="400" y1="3595" x2="1700" y2="3595"/><line x1="400" y1="3655" x2="1700" y2="3655"/>
+  <!-- bedroom 1 rear window -->
+  <rect x="4600" y="3550" width="1100" height="150" fill="#ffffff" stroke="none"/>
+  <line x1="4600" y1="3595" x2="5700" y2="3595"/><line x1="4600" y1="3655" x2="5700" y2="3655"/>
+  <!-- bedroom 1 side window -->
+  <rect x="6021" y="4200" width="150" height="3400" fill="#ffffff" stroke="none"/>
+  <line x1="6066" y1="4200" x2="6066" y2="7600"/><line x1="6126" y1="4200" x2="6126" y2="7600"/>
+  <!-- bedroom 2 door -->
+  <rect x="1900" y="6800" width="900" height="110" fill="#ffffff" stroke="none"/>
+  <path d="M1900,6800 L1900,5900"/><path d="M2800,6800 A900,900 0 0,0 1900,5900"/>
+  <!-- bedroom 1 door -->
+  <rect x="3000" y="7300" width="110" height="900" fill="#ffffff" stroke="none"/>
+  <path d="M3110,7300 L4010,7300"/><path d="M3110,8200 A900,900 0 0,0 4010,7300"/>
+  <!-- master door -->
+  <rect x="2400" y="8600" width="900" height="110" fill="#ffffff" stroke="none"/>
+  <path d="M2400,8710 L2400,9610"/><path d="M3300,8710 A900,900 0 0,1 2400,9610"/>
+  <!-- bath 1 door -->
+  <rect x="2200" y="12500" width="110" height="800" fill="#ffffff" stroke="none"/>
+  <path d="M2200,12500 L1400,12500"/><path d="M2200,13300 A800,800 0 0,0 1400,12500"/>
+  <!-- bath 1 window to A/C -->
+  <rect x="600" y="13475" width="1000" height="150" fill="#ffffff" stroke="none"/>
+  <line x1="600" y1="13520" x2="1600" y2="13520"/><line x1="600" y1="13580" x2="1600" y2="13580"/>
+  <!-- master side window -->
+  <rect x="6021" y="9400" width="150" height="3000" fill="#ffffff" stroke="none"/>
+  <line x1="6066" y1="9400" x2="6066" y2="12400"/><line x1="6126" y1="9400" x2="6126" y2="12400"/>
+  <!-- balcony sliding door -->
+  <rect x="3400" y="13475" width="1600" height="150" fill="#ffffff" stroke="none"/>
+  <line x1="3400" y1="13520" x2="4250" y2="13520"/><line x1="4150" y1="13580" x2="5000" y2="13580"/>
+</g>
+
+<!-- stair (down) -->
+<g stroke="#1c1c1c" stroke-width="30" fill="none">
+  <rect x="150" y="8710" width="1550" height="3380"/>
+  <line x1="150" y1="9017" x2="1700" y2="9017"/><line x1="150" y1="9324" x2="1700" y2="9324"/>
+  <line x1="150" y1="9631" x2="1700" y2="9631"/><line x1="150" y1="9938" x2="1700" y2="9938"/>
+  <line x1="150" y1="10245" x2="1700" y2="10245"/><line x1="150" y1="10552" x2="1700" y2="10552"/>
+  <line x1="150" y1="10859" x2="1700" y2="10859"/><line x1="150" y1="11166" x2="1700" y2="11166"/>
+  <line x1="150" y1="11473" x2="1700" y2="11473"/><line x1="150" y1="11780" x2="1700" y2="11780"/>
+  <line x1="925" y1="8900" x2="925" y2="11950" stroke-width="40" marker-end="url(#ar)"/>
+</g>
+<text x="1100" y="8560" font-size="200" fill="#1c1c1c">DN</text>
+
+<!-- bath fittings -->
+<g stroke="#1c1c1c" stroke-width="28" fill="none">
+  <rect x="3450" y="2600" width="420" height="620" rx="140"/>
+  <circle cx="2450" cy="2900" r="150"/>
+  <rect x="1650" y="12400" width="420" height="620" rx="140"/>
+  <circle cx="700" cy="12700" r="150"/>
+</g>
+
+<!-- labels -->
+<g fill="#1c1c1c" text-anchor="middle" font-size="270" letter-spacing="26">
+  <text x="4565" y="6200">BEDROOM 1</text>
+  <text x="1575" y="5400">BEDROOM 2</text>
+  <text x="3075" y="3080">BATH 2</text>
+  <text x="4000" y="11000">MASTER</text>
+  <text x="4000" y="11380">BEDROOM</text>
+</g>
+<g fill="#3a3a3a" text-anchor="middle" font-size="205" letter-spacing="18">
+  <text x="1175" y="13300">BATH 1</text>
+  <text x="4100" y="14130">BALCONY</text>
+  <text x="1155" y="14130">A/C</text>
+  <text x="3085" y="15650">R.C. ROOF</text>
+  <text x="2350" y="7880">LANDING 梯间</text>
+</g>
+
+<!-- dimensions -->
+<g stroke="#3a3a3a" stroke-width="25" fill="none">
+  <line x1="0" y1="-120" x2="0" y2="-1260"/><line x1="6171" y1="-120" x2="6171" y2="-1260"/>
+  <line x1="0" y1="-1100" x2="6171" y2="-1100" marker-start="url(#ar)" marker-end="url(#ar)"/>
+  <line x1="-120" y1="2275" x2="-1360" y2="2275"/><line x1="-120" y1="13625" x2="-1360" y2="13625"/>
+  <line x1="-120" y1="14600" x2="-1360" y2="14600"/><line x1="-120" y1="16500" x2="-1360" y2="16500"/>
+  <line x1="-1200" y1="2275" x2="-1200" y2="13625" marker-start="url(#ar)" marker-end="url(#ar)"/>
+  <line x1="-1200" y1="13625" x2="-1200" y2="14600" marker-start="url(#ar)" marker-end="url(#ar)"/>
+  <line x1="-1200" y1="14600" x2="-1200" y2="16500" marker-start="url(#ar)" marker-end="url(#ar)"/>
+</g>
+<g fill="#3a3a3a" font-size="245" text-anchor="middle">
+  <text x="3085" y="-1210">6171</text>
+  <text x="-1310" y="7950" transform="rotate(-90 -1310 7950)">11350</text>
+  <text x="-1310" y="14112" font-size="200" transform="rotate(-90 -1310 14112)">975</text>
+  <text x="-1310" y="15550" font-size="200" transform="rotate(-90 -1310 15550)">1900</text>
+</g>
+
+<g transform="translate(0,20700)">
+  <g stroke="#3a3a3a" stroke-width="30">
+    <rect x="0" y="0" width="1000" height="150" fill="#1c1c1c"/><rect x="1000" y="0" width="1000" height="150" fill="#ffffff"/>
+    <rect x="2000" y="0" width="1000" height="150" fill="#1c1c1c"/><rect x="3000" y="0" width="1000" height="150" fill="#ffffff"/>
+    <rect x="4000" y="0" width="1000" height="150" fill="#1c1c1c"/>
+  </g>
+  <g font-size="200" fill="#3a3a3a" text-anchor="middle">
+    <text x="0" y="470">0</text><text x="2000" y="470">2</text><text x="4000" y="470">4</text><text x="5320" y="470">m</text>
+  </g>
+  <text x="6400" y="430" font-size="215" fill="#6d6558">单位 mm · 二楼建筑范围同地面层 6171 × 11350</text>
+</g>
+</svg>
+
+</div>
+
+<section>
+  <h2>实用面积 Usable area（已排除庭院与停车位）</h2>
+  <p class="big">原屋两层 + 扩建 ≈ <b>200 m²</b> ≈ <b>2,150 sq ft</b></p>
+  <table>
+    <tr><th>项目</th><th>m²</th><th>sq ft</th></tr>
+    <tr><td>地面层 室内（原屋 6171 × 11350 范围内）</td><td>67.2</td><td>723</td></tr>
+    <tr><td>二楼 室内（原屋）</td><td>65.2</td><td>702</td></tr>
+    <tr class="sum"><td>原屋两层 室内小计</td><td>132.4</td><td>1,425</td></tr>
+    <tr><td>地面层 TERRACE（半户外）</td><td>2.7</td><td>29</td></tr>
+    <tr><td>二楼 BALCONY + A/C 位（半户外）</td><td>5.7</td><td>62</td></tr>
+    <tr class="sum"><td>原屋合计（含半户外）</td><td>140.8</td><td>1,515</td></tr>
+    <tr><td>新建扩建 17'-0" × 40'-0"（净内空，已扣斜角）</td><td>59.3</td><td>638</td></tr>
+    <tr class="tot"><td>总实用面积</td><td>200.1</td><td>2,154</td></tr>
+    <tr class="dim"><td>— 已排除：后院 REAR YARD</td><td>16.9</td><td>182</td></tr>
+    <tr class="dim"><td>— 已排除：车棚 + 车道</td><td>38.2</td><td>411</td></tr>
+    <tr class="dim"><td>— 已排除：其余草地</td><td>≈65</td><td>≈700</td></tr>
+    <tr class="dim"><td>地段总面积（参考）</td><td>252.4</td><td>2,717</td></tr>
+  </table>
+</section>
+
+<section>
+  <h2>说明 Notes</h2>
+  <ul>
+    <li>官方尺寸（13196 / 6171 / 2275 / 11350 / 6187 / 19812）完全照原图。二楼官方尺寸只有 6171 × 11350，与地面层相同。</li>
+    <li>面积核对：6171 × 11350 = 70.0 m²／层 → 两层 140.1 m²，加扩建净内空 59.3 m² = 199.4 m²，与上表 200.1 吻合（差异来自后方凹位与露台外伸互相抵消）。</li>
+    <li class="warn">17呎 + 5呎 = 22呎，但屋身右边可用地是 7025mm（约 23'-1"）。这里把扩建<strong>净宽做足 17'-0"</strong>，墙厚 150，余下退缩 1696（约 5'-7"）。</li>
+    <li>40'-0"（12192）由后界墙量起，扩建前墙比屋子前墙退后 1433mm。</li>
+    <li>后界墙：屋身 6171 范围内半墙，扩建范围全墙；左边界全墙 —— 依原图标注。</li>
+    <li>扩建只建一层，不计二楼；如日后加建二楼，可再多约 59 m²（638 sq ft）。</li>
+  </ul>
+</section>
+
+<section>
+  <h2>待确认 To confirm</h2>
+  <ul>
+    <li>二楼 BATH 2 的门：原图看来是从 BEDROOM 2 进入（而非梯间走廊），请确认。</li>
+    <li>原二楼图在 BEDROOM 1 那一侧似有凸出（约 1.2m），我暂时画平；若确实凸出，二楼要再加约 5.9 m²（63 sq ft）。</li>
+    <li>BALCONY 与 A/C 位是外伸出建筑线（约 975mm）还是内缩？现按外伸画。</li>
+    <li>后角 45° 斜墙 + 门：是斜切墙身，还是只是门的开启方向？</li>
+    <li>图三蓝色框两处（后院↔扩建、厨房／TERRACE 旁）是否代表要开门进扩建区？</li>
+    <li>扩建中段要不要屋顶（现只标了前后两段）？</li>
+  </ul>
+</section>
+
+<script>
+(function(){
+  var stage=document.getElementById('stage');
+  var gf=document.getElementById('svgGF'), ff=document.getElementById('svg1F');
+  var bGF=document.getElementById('bGF'), b1F=document.getElementById('b1F');
+  var z=1;
+  function apply(){ [gf,ff].forEach(function(s){ s.style.width=(100*z)+'%'; s.style.minWidth=(100*z)+'%'; }); }
+  function show(which){
+    var g = which==='gf';
+    gf.classList.toggle('hide',!g); ff.classList.toggle('hide',g);
+    bGF.classList.toggle('on',g);   b1F.classList.toggle('on',!g);
+    stage.scrollTo(0,0);
+  }
+  bGF.onclick=function(){show('gf');}; b1F.onclick=function(){show('ff');};
+  document.getElementById('zin').onclick=function(){ z=Math.min(z*1.5,10); apply(); };
+  document.getElementById('zout').onclick=function(){ z=Math.max(z/1.5,1); apply(); };
+  document.getElementById('zfit').onclick=function(){ z=1; apply(); stage.scrollTo(0,0); };
+  apply();
+  var down=false,sx=0,sy=0,l=0,t=0;
+  stage.addEventListener('pointerdown',function(e){down=true;sx=e.clientX;sy=e.clientY;l=stage.scrollLeft;t=stage.scrollTop;});
+  stage.addEventListener('pointermove',function(e){ if(!down)return; stage.scrollLeft=l-(e.clientX-sx); stage.scrollTop=t-(e.clientY-sy); });
+  ['pointerup','pointercancel','pointerleave'].forEach(function(ev){ stage.addEventListener(ev,function(){down=false;}); });
+})();
+</script>
+</body>
+</html>
